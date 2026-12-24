@@ -1,0 +1,36 @@
+scheme,fold,model,n,MAE,RMSE,MAPE%,MdAPE%,bias%
+forward,2025-05,Median $/mile table,9696,201.4161,665.2818,8.2095,5.9278,-5.7941
+forward,2025-05,GBM + quote_signal,9696,140.7734,639.4240,6.1605,2.1739,-1.2470
+forward,2025-05,"GBM, no quote_signal",9696,122.0997,638.3689,5.0269,2.4583,-2.3254
+forward,2025-05,Structured ridge,9696,89.7840,628.6879,3.7562,1.2885,-0.5991
+forward,2025-05,Structured ridge + GBM (final),9696,89.4422,628.6706,3.7423,1.2784,-0.6050
+"forward, unseen cities",2025-05,Median $/mile table,1846,208.8164,554.0494,9.0027,6.7375,-6.6653
+"forward, unseen cities",2025-05,GBM + quote_signal,1846,132.7502,527.4311,6.1581,2.3202,-1.5451
+"forward, unseen cities",2025-05,"GBM, no quote_signal",1846,119.3550,521.3923,5.3430,2.7243,-2.6222
+"forward, unseen cities",2025-05,Structured ridge,1846,82.2440,512.1148,3.8780,1.2984,-0.7898
+"forward, unseen cities",2025-05,Structured ridge + GBM (final),1846,82.0341,512.1116,3.8720,1.3041,-0.7309
+forward,2025-07,Median $/mile table,9671,135.5017,630.0085,5.9856,3.2765,-0.7696
+forward,2025-07,GBM + quote_signal,9671,178.3623,644.3042,7.3786,3.3574,0.3299
+forward,2025-07,"GBM, no quote_signal",9671,148.4397,626.6305,6.3958,3.8240,3.7740
+forward,2025-07,Structured ridge,9671,90.0045,618.5811,3.9332,1.3910,0.8977
+forward,2025-07,Structured ridge + GBM (final),9671,89.5659,618.5364,3.9164,1.3786,0.8958
+"forward, unseen cities",2025-07,Median $/mile table,2319,121.5423,463.2782,5.3983,3.2245,0.1144
+"forward, unseen cities",2025-07,GBM + quote_signal,2319,151.6188,482.3261,6.3083,3.1334,0.7110
+"forward, unseen cities",2025-07,"GBM, no quote_signal",2319,139.5001,467.3057,5.9943,3.9582,3.8927
+"forward, unseen cities",2025-07,Structured ridge,2319,76.1864,454.0343,3.2338,1.3115,0.6212
+"forward, unseen cities",2025-07,Structured ridge + GBM (final),2319,76.3721,453.6750,3.2453,1.3209,0.6464
+forward,2025-09,Median $/mile table,9523,135.1600,638.1332,6.1248,3.1611,-0.7533
+forward,2025-09,GBM + quote_signal,9523,112.4108,636.0184,4.7211,2.0199,-1.7168
+forward,2025-09,"GBM, no quote_signal",9523,114.1237,636.3072,4.9060,2.1745,-2.0475
+forward,2025-09,Structured ridge,9523,93.2018,630.9573,4.0867,1.3647,-0.7780
+forward,2025-09,Structured ridge + GBM (final),9523,92.3193,630.7852,4.0467,1.3225,-0.7778
+"forward, unseen cities",2025-09,Median $/mile table,2158,173.9941,835.7216,5.6380,2.9418,-0.3130
+"forward, unseen cities",2025-09,GBM + quote_signal,2158,150.8583,836.1217,4.5297,2.0007,-1.6328
+"forward, unseen cities",2025-09,"GBM, no quote_signal",2158,153.0496,835.9415,4.7102,2.1867,-1.9366
+"forward, unseen cities",2025-09,Structured ridge,2158,127.7604,829.9907,3.9044,1.3565,-0.7408
+"forward, unseen cities",2025-09,Structured ridge + GBM (final),2158,127.6089,829.8563,3.9056,1.3562,-0.7184
+random 80/20 (contrast),-,Median $/mile table,9600,138.5869,548.3274,6.4955,3.6019,-0.0238
+random 80/20 (contrast),-,GBM + quote_signal,9600,70.6272,531.0501,3.4202,0.8839,-0.0002
+random 80/20 (contrast),-,"GBM, no quote_signal",9600,77.3054,531.1532,3.7414,1.2412,-0.0285
+random 80/20 (contrast),-,Structured ridge,9600,76.7625,531.0247,3.6992,1.2125,-0.0159
+random 80/20 (contrast),-,Structured ridge + GBM (final),9600,75.9900,530.8831,3.6681,1.1867,-0.0193

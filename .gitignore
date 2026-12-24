@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+# original downloads; renamed copies live in data/
+/train-test.csv
+/validation.csv
+/validation-predictions-template.csv
+/december-chart-inputs.csv
+/*.zip
